@@ -1,20 +1,20 @@
 {
-  "name": "toolbox_sdk",
-  "package": "toolbox-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة toolbox_sdk — مكتبة toolbox_sdk للغة APL للغة APL",
-  "description": "مكتبة toolbox_sdk للغة APL. كلمات عربية للغة APL تلف حزمة toolbox_sdk.",
-  "entry": "toolbox_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "toolbox-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "toolbox_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-toolbox_sdk"
+ "name": "toolbox_sdk",
+ "package": "toolbox-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة toolbox_sdk للغة APL",
+ "description": "مكتبة toolbox_sdk للغة APL. كلمات عربية للغة APL تلف حزمة toolbox_sdk.",
+ "entry": "toolbox_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "toolbox-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "toolbox_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-toolbox_sdk"
 }
